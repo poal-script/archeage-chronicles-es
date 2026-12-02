@@ -1,5 +1,5 @@
 {
-    "installerVersion":  "2.1.0",
+    "installerVersion":  "2.2.0",
     "installer":  "AAC-Traducciones.exe",
     "languages":  [
                       {
@@ -7,33 +7,27 @@
                           "culture":  "es-ES",
                           "status":  "complete",
                           "coverage":  100,
-                          "version":  "1.3.0",
-                          "build":  "26912079",
+                          "version":  "1.4.0",
+                          "build":  "27050653",
                           "locres":  "String.es.locres",
-                          "sha256":  "1b70173ad24e62f558e1bc36e0f1fde9e526bb478f15d56b218abab0c6a975d3",
-                          "notes":  "Build 26912079: textos nuevos traducidos."
+                          "sha256":  "491b05ca9f90fa7d8d4f097ba90b815ddd70abbd750d656c4592dd7c91d9c003",
+                          "notes":  "Build 27050653: textos nuevos traducidos (incluidos los textos en coreano de la build actual)."
                       },
                       {
                           "code":  "fr",
                           "culture":  "fr-FR",
                           "status":  "complete",
                           "coverage":  100,
-                          "version":  "1.1.0",
-                          "build":  "26912079",
+                          "version":  "1.2.0",
+                          "build":  "27050653",
                           "locres":  "String.fr.locres",
-                          "sha256":  "e57e89913cc70bfb96be2b2f973d4fc7efdb34dda985a59a1c6941c406b01e0e",
-                          "notes":  "Build 26912079: textos nuevos traducidos al francés."
+                          "sha256":  "fcdd557934009e75b88908c4f04456f475cfd65b7b1c69840c15fbe21ce62879",
+                          "notes":  "Build 27050653: textos nuevos traducidos al francés (incluidos los textos en coreano de la build actual)."
                       },
                       {
                           "code":  "de",
                           "culture":  "de-DE",
-                          "status":  "complete",
-                          "coverage":  100,
-                          "version":  "1.1.0",
-                          "build":  "26912079",
-                          "locres":  "String.de.locres",
-                          "sha256":  "ad893aa0fb5336cc7b9619c83712a211cf9ebc851a5370afc9c15415af3b2ef7",
-                          "notes":  "Build 26912079: textos nuevos traducidos al alemán."
+                          "status":  "coming"
                       },
                       {
                           "code":  "it",
