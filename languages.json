@@ -1,5 +1,5 @@
 {
-    "installerVersion":  "2.2.0",
+    "installerVersion":  "2.2.1",
     "installer":  "AAC-Traducciones.exe",
     "languages":  [
                       {
@@ -7,10 +7,10 @@
                           "culture":  "es-ES",
                           "status":  "complete",
                           "coverage":  100,
-                          "version":  "1.4.0",
+                          "version":  "1.4.1",
                           "build":  "27050653",
                           "locres":  "String.es.locres",
-                          "sha256":  "491b05ca9f90fa7d8d4f097ba90b815ddd70abbd750d656c4592dd7c91d9c003",
+                          "sha256":  "91810dd126d7d33467f09d44f3b2258d11bbf8ec7e5e84d42bde3e4843a9822d",
                           "notes":  "Build 27050653: textos nuevos traducidos (incluidos los textos en coreano de la build actual)."
                       },
                       {
@@ -18,10 +18,10 @@
                           "culture":  "fr-FR",
                           "status":  "complete",
                           "coverage":  100,
-                          "version":  "1.2.0",
+                          "version":  "1.2.1",
                           "build":  "27050653",
                           "locres":  "String.fr.locres",
-                          "sha256":  "fcdd557934009e75b88908c4f04456f475cfd65b7b1c69840c15fbe21ce62879",
+                          "sha256":  "1aed8fec362a297de7f6ae71671ec6f5120a35923201a8a60c31f5dfd82c8294",
                           "notes":  "Build 27050653: textos nuevos traducidos al francés (incluidos los textos en coreano de la build actual)."
                       },
                       {
