@@ -1,5 +1,5 @@
 {
-    "installerVersion":  "2.2.1",
+    "installerVersion":  "2.2.2",
     "installer":  "AAC-Traducciones.exe",
     "languages":  [
                       {
@@ -23,16 +23,6 @@
                           "locres":  "String.fr.locres",
                           "sha256":  "ef7dd6d0f517967b821b80f699899c1b2cb1a3a4c4e6bcd36c288be06823d508",
                           "notes":  "Build 27256188 (vEA26.12.9.1320): textos nuevos traducidos al francés (fiesta de la Noche de Invierno, misiones de Azhra y de la granja Monde, nueva arma y perfil)."
-                      },
-                      {
-                          "code":  "de",
-                          "culture":  "de-DE",
-                          "status":  "coming"
-                      },
-                      {
-                          "code":  "it",
-                          "culture":  "it-IT",
-                          "status":  "coming"
                       },
                       {
                           "code":  "en",
