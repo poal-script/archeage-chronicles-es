@@ -2,7 +2,7 @@
 
 # ArcheAge Chronicles — Fan translations / Traducciones / Traductions
 
-**🇪🇸 [Español](#español) · 🇫🇷 [Français](#français) · 🇩🇪 [Deutsch](#deutsch) · 🇮🇹 [Italiano](#italiano) · 🇬🇧 [English](#english)**
+**🇪🇸 [Español](#español) · 🇫🇷 [Français](#français) · 🇬🇧 [English](#english)**
 
 **[⬇ Download / Descargar / Télécharger](https://github.com/poal-script/archeage-chronicles-es/releases/latest)** → `AAC-Traducciones.exe`
 
@@ -12,10 +12,6 @@ One installer, one language selector with flags. Open it, pick your language and
 |---|---|
 | 🇪🇸 Español | ✅ Available (54,000+ texts) |
 | 🇫🇷 Français | ✅ Available |
-| 🇩🇪 Deutsch | ✅ Available |
-| 🇮🇹 Italiano | 🛠 In preparation |
-
-Want to help with Italian? Open an [issue](https://github.com/poal-script/archeage-chronicles-es/issues) and tell us which language.
 
 ---
 
@@ -26,7 +22,7 @@ Unofficial fan translations of **ArcheAge Chronicles**: interface, quests, dialo
 1. Download `AAC-Traducciones.exe` from the [latest release](https://github.com/poal-script/archeage-chronicles-es/releases/latest).
 2. Close the game and its launcher.
 3. Run the installer (it asks for administrator rights because it writes to the Steam game folder), **choose your language** and press **Install / Update**.
-4. Start the game from Steam. If it is still in English: Steam → ArcheAge Chronicles → Properties → Launch options → `-culture=es-ES` (use `fr-FR`, `de-DE` or `it-IT` for the other languages).
+4. Start the game from Steam. If it is still in English: Steam → ArcheAge Chronicles → Properties → Launch options → `-culture=es-ES` (use `fr-FR` for French).
 
 To go back to English press **Back to English**. Translation files stay installed so you can switch again at any time.
 
@@ -52,31 +48,9 @@ Traductions de fans d'**ArcheAge Chronicles** : interface, quêtes, dialogues, o
 
 La traduction française est **disponible**. Pour revenir à l'anglais, cliquez sur **Revenir à l'anglais**.
 
-## Deutsch
-
-Inoffizielle Fan-Übersetzungen für **ArcheAge Chronicles**: Oberfläche, Quests, Dialoge, Gegenstände, Fähigkeiten und Beschreibungen. Die Sprachausgabe bleibt unverändert.
-
-1. Lade `AAC-Traducciones.exe` aus dem [neuesten Release](https://github.com/poal-script/archeage-chronicles-es/releases/latest) herunter.
-2. Schließe das Spiel und seinen Launcher.
-3. Starte das Installationsprogramm (es braucht Administratorrechte, weil es in den Steam-Spielordner schreibt), **wähle deine Sprache** und klicke auf **Installieren / Aktualisieren**.
-4. Starte das Spiel über Steam. Falls es auf Englisch bleibt: Steam → ArcheAge Chronicles → Eigenschaften → Startoptionen → `-culture=de-DE`.
-
-Die deutsche Übersetzung ist **verfügbar**. Mit **Zurück zu Englisch** wechselst du zurück.
-
-## Italiano
-
-Traduzioni non ufficiali di **ArcheAge Chronicles** realizzate dai fan: interfaccia, missioni, dialoghi, oggetti, abilità e descrizioni. Le voci non cambiano.
-
-1. Scarica `AAC-Traducciones.exe` dall'[ultima release](https://github.com/poal-script/archeage-chronicles-es/releases/latest).
-2. Chiudi il gioco e il suo launcher.
-3. Avvia il programma di installazione (richiede i permessi di amministratore perché scrive nella cartella Steam del gioco), **scegli la tua lingua** e premi **Installa / Aggiorna**.
-4. Avvia il gioco da Steam. Se resta in inglese: Steam → ArcheAge Chronicles → Proprietà → Opzioni di avvio → `-culture=it-IT`.
-
-La traduzione italiana è **in preparazione** (nel programma compare «In arrivo»). Per tornare all'inglese premi **Torna all'inglese**.
-
 ## What the installer does / Qué hace / Ce que fait l'installateur
 
-- Copies `String.locres` to `X5\Content\Localization\String\<culture>\` inside the game folder (`es-ES`, `fr-FR`, `de-DE`, `it-IT`).
+- Copies `String.locres` to `X5\Content\Localization\String\<culture>\` inside the game folder (`es-ES`, `fr-FR`).
 - Sets `Culture=<culture>` in `%LOCALAPPDATA%\X5\Saved\Config\Windows\GameUserSettings.ini` (keeps a copy first: `GameUserSettings.ini.antes-de-traduccion`).
 - **Does not modify** the `.pak` files or the game executable.
 - Checks the integrity (SHA-256) of everything it installs or downloads.
@@ -89,7 +63,7 @@ Source: [`Instalador.cs`](Instalador.cs).
 - **Traits** and **Raid** stay in English on purpose (all languages).
 - Found an error? Open an [issue](https://github.com/poal-script/archeage-chronicles-es/issues) with a screenshot and where it appears.
 
-## Support / Apoya / Soutenez / Unterstütze / Sostieni / Wesprzyj
+## Support / Apoya / Soutenez
 
 Free, and always will be. If it helps you and you want to keep it up to date with every patch:
 
