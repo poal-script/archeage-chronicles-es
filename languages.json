@@ -7,22 +7,22 @@
                           "culture":  "es-ES",
                           "status":  "complete",
                           "coverage":  100,
-                          "version":  "1.5.0",
-                          "build":  "27256188",
+                          "version":  "1.6.0",
+                          "build":  "27465280",
                           "locres":  "String.es.locres",
-                          "sha256":  "0f07475fdb40e7e4b1e0142d153da5ce54f4c55196ec642b70df3f1c4614bd98",
-                          "notes":  "Build 27256188 (vEA26.12.9.1320): textos nuevos del Festival de la Noche de Invierno, misiones de Azhra, perfil, gremio y personalización traducidos."
+                          "sha256":  "0fa056a981cc04a9960f0cdd28098d7e24235b9a216a54b47473c39d3e40f6d5",
+                          "notes":  "Build 27465280 (vEA26.12.17.640): textos nuevos y cambiados traducidos (bolas de nieve y muñecos de nieve, traje de Papá Noel, rayos en Astron, Costas de Diamante y Ruinas Gylden, piedras lunares del Tirano Iracundo, venta y desmontaje de objetos de alto grado, ajustes del chat y de efectos de combate, Traits actualizados)."
                       },
                       {
                           "code":  "fr",
                           "culture":  "fr-FR",
                           "status":  "complete",
                           "coverage":  100,
-                          "version":  "1.4.0",
-                          "build":  "27256188",
+                          "version":  "1.5.0",
+                          "build":  "27465280",
                           "locres":  "String.fr.locres",
-                          "sha256":  "ef7dd6d0f517967b821b80f699899c1b2cb1a3a4c4e6bcd36c288be06823d508",
-                          "notes":  "Build 27256188 (vEA26.12.9.1320): textos nuevos traducidos al francés (fiesta de la Noche de Invierno, misiones de Azhra y de la granja Monde, nueva arma y perfil)."
+                          "sha256":  "7c05010668ec6f4caae29b4bddb7cfc944dfcde9a8fe2adf92cc4e6f5d103108",
+                          "notes":  "Build 27465280 (vEA26.12.17.640): textes nouveaux et modifiés traduits (boules et bonshommes de neige, costume de père Noël, foudre à Astron, Rivages de Diamant et Ruines de Gylden, pierres lunaires du Tyran Furieux, vente et démantèlement d\u0027objets de haut niveau, paramètres du chat et des effets de combat, Traits mis à jour)."
                       },
                       {
                           "code":  "en",
